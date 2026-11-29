@@ -353,7 +353,10 @@ with gr.Blocks(
                 ],
                 textbox=gr.Textbox(
                     placeholder="Type your answer or start a conversation...",
-                    lines=2
+                    lines=2,
+                    submit_btn=True,
+                    stop_btn=True,
+                    show_label=False
                 ),
                 examples=[
                     ["Start today's communication practice."],
